@@ -1,0 +1,23 @@
+# Python & Environment
+__pycache__/
+*.pyc
+.vscode/
+
+# Installer & File Besar (Wajib biar gak kena limit 100MB GitHub)
+*.msi
+*.jar
+*.exe
+
+# Data Runtime Server Minecraft & Logs
+logs/
+crash-reports/
+world/
+world_nether/
+world_the_end/
+usercache.json
+.console_history
+version_history.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
